@@ -36,8 +36,8 @@ class MyHomePage extends StatelessWidget {
       body: Column(
         mainAxisAlignment: MainAxisAlignment.spaceAround,
         crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: const [
-          SizedBox(
+        children: [
+          const SizedBox(
             width: double.infinity,
             child: Card(
               color: Colors.blue,
@@ -45,7 +45,11 @@ class MyHomePage extends StatelessWidget {
               elevation: 5,
             ),
           ),
-          Card(child: Text('Lista de Treansações')),
+          Column(
+            children: _transactions.map((tr) {
+              return Card(child: Text(tr.title));
+            }).toList(),
+          ),
         ],
       ),
     );
