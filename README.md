@@ -1,16 +1,55 @@
-# expenses
+# 📱 Expenses App
 
-A new Flutter project.
+Aplicação mobile desenvolvida com **Flutter**, com foco no **controle de despesas pessoais**.  
+Este projeto foi criado como parte de estudos práticos em desenvolvimento mobile, aplicando conceitos de organização de projeto, componentes visuais e lógica de negócio.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Funcionalidades
 
-A few resources to get you started if this is your first Flutter project:
+- Cadastro de despesas  
+- Listagem de gastos  
+- Organização básica das informações  
+- Interface simples e intuitiva  
+- Estrutura preparada para evolução futura  
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+> ⚠️ **Observação:** Este projeto encontra-se em fase de protótipo e ainda pode receber melhorias, como persistência de dados e novas funcionalidades.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Flutter**  
+- **Dart**  
+- **Android SDK**  
+- **Material Design**  
+- **Git & GitHub**  
+
+---
+## ▶️ Como Executar o Projeto
+
+### Pré-requisitos
+
+Para executar, é preciso ter instalado em sua máquina:
+
+- Flutter
+- Android Studio ou VS Code
+- Emulador Android ou dispositivo físico
+- Git
+
+---
+
+### Passo a passo
+
+```bash
+# Clone o repositório
+git clone https://github.com/seu-usuario/expenses-dev.git
+
+# Acesse a pasta do projeto
+cd expenses-dev
+
+# Instale as dependências
+flutter pub get
+
+# Execute a aplicação
+flutter run
